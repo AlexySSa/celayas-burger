@@ -41,7 +41,7 @@ Para repetir la prueba, abre el sitio por HTTP en Chrome, ve a DevTools, selecci
 
 - Edita el arreglo `productos` en `dist/js/menu.js` para actualizar el menú. Conserva las categorías disponibles o añade una en `etiquetas` y su botón en `dist/index.html`. Usa texto plano en los datos, ya que el renderizado requiere `innerHTML`.
 - Guarda fotos en `dist/img/` en formato WebP. Si cambias el tamaño de las fotos del catálogo, ajusta las dimensiones de las imágenes en `renderizarMenu()`.
-- En `dist/index.html`, actualiza los horarios, el canal de consultas y el enlace de Maps con los datos que confirme el propietario. Ahora el enlace de Maps muestra la zona de Lolotique. El catálogo y las fotografías son ilustrativos.
+- En `dist/index.html`, actualiza los horarios, el canal de consultas y el enlace de Maps con los datos que confirme el propietario. La referencia de ubicación, el horario y el correo son datos de muestra. El enlace de Maps muestra la zona de Lolotique. El catálogo y las fotografías son ilustrativos.
 - Las fuentes locales son Barlow Condensed y DM Sans. Sus licencias OFL están en `dist/css/fuentes/`.
 
 ## Guion para la defensa
