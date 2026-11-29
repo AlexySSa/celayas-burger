@@ -16,4 +16,4 @@ python -m http.server 8080 --directory dist
 
 ## Cómo se hizo
 
-Usamos HTML para la estructura y CSS con Grid y Flexbox para adaptar la página a distintos tamaños de pantalla. Los productos y sus precios están en un arreglo en `dist/js/menu.js`. JavaScript usa esos datos para mostrar las tarjetas y actualizar el menú cuando cambian los filtros.
+Usamos [HTML](dist/index.html) para la estructura y [CSS](dist/css/estilos.css) con Grid y Flexbox para adaptar la página a distintos tamaños de pantalla. Los productos y sus precios están en un arreglo de [JavaScript](dist/js/menu.js). Con esos datos se muestran las tarjetas y se actualiza el menú cuando cambian los filtros.
