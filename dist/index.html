@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es-SV">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explora el menú de muestra de Celayas Burger y consulta su zona en Lolotique, San Miguel.">
+  <meta name="theme-color" content="#0b2532">
+  <link rel="icon" href="img/icono.webp" type="image/webp">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script defer src="js/menu.js"></script>
+  <title>CELAYAS BURGER · Lolotique</title>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera-contenido">
+      <a class="marca" href="#inicio" aria-label="Celayas Burger, inicio">
+        <span class="marca-icono" aria-hidden="true"><i></i></span>
+        <span class="marca-nombre">CELAYAS<span>BURGER</span></span>
+      </a>
+
+      <nav class="navegacion" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#menu">Menú</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section id="inicio" class="portada" aria-labelledby="titulo">
+      <div class="contenedor portada-contenido">
+        <div class="portada-texto">
+          <p class="ubicacion"><span class="ubicacion-icono" aria-hidden="true"></span> Lolotique, San Miguel</p>
+          <h1 id="titulo">Hamburguesas<br><span>con todo.</span></h1>
+          <p class="portada-intro">Explora hamburguesas, combos y acompañamientos en un solo menú.</p>
+          <div class="portada-acciones">
+            <a class="boton boton-primario" href="#menu">Explorar el menú</a>
+            <a class="enlace-portada" href="#contacto">Ver ubicación</a>
+          </div>
+        </div>
+
+        <div class="portada-foto">
+          <img
+            src="img/portada-720.webp"
+            srcset="img/portada-480.webp 480w, img/portada-720.webp 720w, img/portada-1080.webp 1080w"
+            sizes="(min-width: 80rem) 680px, (min-width: 55rem) 55vw, (min-width: 40rem) 75vw, 100vw"
+            width="1080" height="810" fetchpriority="high"
+            alt="Foto ilustrativa de una hamburguesa doble con queso, pepinillos y papas fritas">
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="menu-seccion" aria-labelledby="menu-titulo">
+      <div class="contenedor">
+        <div class="menu-encabezado">
+          <div>
+            <h2 id="menu-titulo">El menú</h2>
+          </div>
+          <p class="nota-menu" id="nota-menu">Menú de muestra. El menú oficial está pendiente de confirmación.</p>
+        </div>
+
+        <div id="controles-menu" class="menu-controles" hidden>
+          <div class="filtros" role="group" aria-label="Categoría del menú" id="categorias">
+            <button type="button" data-categoria="todas" aria-pressed="true">Todo</button>
+            <button type="button" data-categoria="hamburguesas" aria-pressed="false">Hamburguesas</button>
+            <button type="button" data-categoria="combos" aria-pressed="false">Combos</button>
+            <button type="button" data-categoria="acompanamientos" aria-pressed="false">Acompañamientos</button>
+            <button type="button" data-categoria="bebidas" aria-pressed="false">Bebidas</button>
+          </div>
+
+          <div class="busqueda" role="search" aria-label="Menú">
+            <label for="buscar" class="solo-lectores">Buscar en el menú</label>
+            <span class="lupa" aria-hidden="true"></span>
+            <input type="search" id="buscar" placeholder="Buscar en el menú" autocomplete="off">
+          </div>
+        </div>
+
+        <p id="cantidad-resultados" class="resultados" role="status" aria-atomic="true"></p>
+        <div class="menu-grid" id="catalogo" aria-describedby="nota-menu"></div>
+
+        <div id="sin-resultados" class="sin-resultados" hidden>
+          <p>Prueba con otra búsqueda o revisa todo el menú.</p>
+          <button id="limpiar-filtros" type="button" class="boton boton-primario">Restablecer filtros</button>
+        </div>
+
+        <noscript><p>Activa JavaScript en tu navegador para usar el menú interactivo.</p></noscript>
+      </div>
+    </section>
+
+    <section id="nosotros" class="nosotros" aria-labelledby="nosotros-titulo">
+      <div class="contenedor nosotros-contenido">
+        <div>
+          <p class="rotulo">Nosotros</p>
+          <h2 id="nosotros-titulo">De Lolotique.</h2>
+        </div>
+        <p>CELAYAS BURGER es un negocio de hamburguesas en Lolotique, San Miguel. Esta web reúne el menú y la información de visita en un solo lugar.</p>
+      </div>
+    </section>
+
+    <section id="contacto" class="contacto" aria-labelledby="contacto-titulo">
+      <div class="contenedor contacto-contenido">
+        <div>
+          <p class="rotulo">Contacto</p>
+          <h2 id="contacto-titulo">Visítanos</h2>
+        </div>
+
+        <!-- Actualiza estos datos cuando el negocio confirme su información oficial. -->
+        <dl class="datos-visita">
+          <div>
+            <dt>Ubicación</dt>
+            <dd>Lolotique, San Miguel, El Salvador</dd>
+            <dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Lolotique%2C%20San%20Miguel%2C%20El%20Salvador">Ver la zona en Google Maps</a></dd>
+          </div>
+          <div>
+            <dt>Horarios</dt>
+            <dd>Pendientes de confirmación.</dd>
+          </div>
+          <div>
+            <dt>Consultas</dt>
+            <dd>Canal oficial pendiente de confirmación.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-contenido">
+      <a href="#inicio" class="pie-marca">CELAYAS BURGER</a>
+      <p>Proyecto académico de Diseño Web Adaptable · UNIVO</p>
+    </div>
+  </footer>
+</body>
+</html>
