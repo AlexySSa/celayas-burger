@@ -59,7 +59,7 @@
           <div>
             <h2 id="menu-titulo">El menú</h2>
           </div>
-          <p class="nota-menu" id="nota-menu">Menú de muestra. El menú oficial está pendiente de confirmación.</p>
+          <p class="nota-menu" id="nota-menu">Productos y precios de muestra en dólares (USD).</p>
         </div>
 
         <div id="controles-menu" class="menu-controles" hidden>
@@ -71,10 +71,20 @@
             <button type="button" data-categoria="bebidas" aria-pressed="false">Bebidas</button>
           </div>
 
-          <div class="busqueda" role="search" aria-label="Menú">
-            <label for="buscar" class="solo-lectores">Buscar en el menú</label>
-            <span class="lupa" aria-hidden="true"></span>
-            <input type="search" id="buscar" placeholder="Buscar en el menú" autocomplete="off">
+          <div class="menu-campos">
+            <div class="busqueda" role="search" aria-label="Menú">
+              <label for="buscar" class="solo-lectores">Buscar en el menú</label>
+              <span class="lupa" aria-hidden="true"></span>
+              <input type="search" id="buscar" placeholder="Buscar en el menú" autocomplete="off">
+            </div>
+            <div class="menu-orden">
+              <label for="orden" class="solo-lectores">Ordenar productos</label>
+              <select id="orden">
+                <option value="carta">Orden de la carta</option>
+                <option value="precio-asc">Precio de menor a mayor</option>
+                <option value="precio-desc">Precio de mayor a menor</option>
+              </select>
+            </div>
           </div>
         </div>
 

@@ -39,21 +39,25 @@ Para repetir la prueba, abre el sitio por HTTP en Chrome, ve a DevTools, selecci
 
 ## Actualizar el contenido
 
-- Edita el arreglo `productos` en `dist/js/menu.js` para actualizar el menú. Conserva las categorías disponibles o añade una en `etiquetas` y su botón en `dist/index.html`. Usa texto plano en los datos, ya que el renderizado requiere `innerHTML`.
+- Edita el arreglo `productos` en `dist/js/menu.js` para actualizar el menú. Guarda cada precio como un número en dólares. Conserva las categorías disponibles o añade una en `etiquetas` y su botón en `dist/index.html`. Usa texto plano en los datos, ya que el renderizado requiere `innerHTML`.
 - Guarda fotos en `dist/img/` en formato WebP. Si cambias el tamaño de las fotos del catálogo, ajusta las dimensiones de las imágenes en `renderizarMenu()`.
-- En `dist/index.html`, actualiza los horarios, el canal de consultas y el enlace de Maps con los datos que confirme el propietario. La referencia de ubicación, el horario y el correo son datos de muestra. El enlace de Maps muestra la zona de Lolotique. El catálogo y las fotografías son ilustrativos.
+- En `dist/index.html`, actualiza los horarios, el canal de consultas y el enlace de Maps con los datos que confirme el propietario. La referencia de ubicación, el horario y el correo son datos de muestra. El enlace de Maps muestra la zona de Lolotique. Los productos, precios en USD y fotografías son ilustrativos.
 - Las fuentes locales son Barlow Condensed y DM Sans. Sus licencias OFL están en `dist/css/fuentes/`.
 
 ## Guion para la defensa
 
-| Minuto | Integrante | Demostración |
-| --- | --- | --- |
-| 0–2 | Alexy Ariel Sánchez Suriano | Abrir la portada, explicar el objetivo y recorrer Inicio, Menú, Nosotros y Contacto. Mostrar los elementos semánticos en el HTML. |
-| 2–4 | Marlon Enrique Quevedo Argueta | Cambiar de móvil a tableta y escritorio en DevTools. Mostrar las reglas de Grid del catálogo y el Flexbox de la navegación. |
-| 4–6 | Diego Armando Molina Fernández | Abrir `menu.js`. Identificar las propiedades de un objeto de `productos` y seguir el ciclo `for...of` hasta la asignación a `innerHTML`. |
-| 6–8 | Jhoscar Manuel Ochoa Nuñez | Elegir Bebidas y buscar `limon`. Probar una consulta sin coincidencias y restablecer los filtros. Mostrar cómo se actualizan el contador y el estado activo. |
-| 8–10 | Carlos Manuel Rodríguez Hernández | Mostrar Lighthouse, revisar un WebP y sus dimensiones en DevTools y abrir el README en el repositorio. |
-| 10–15 | Todo el equipo | Responder las preguntas del docente. |
+Jhoscar Manuel Ochoa Nuñez presenta durante 10 minutos y responde preguntas durante los 5 minutos restantes.
+
+| Minutos | Demostración |
+| --- | --- |
+| 0–2 | Presentar el sitio y mostrar el HTML semántico en `dist/index.html`. |
+| 2–4 | Probar 390, 768 y 1366 px. Mostrar CSS Grid y Flexbox. |
+| 4–6 | Mostrar `productos`, el campo `precio`, `for...of` e `innerHTML` en `dist/js/menu.js`. |
+| 6–8 | Filtrar Bebidas, ordenar por precio y buscar LIMÓN. Probar una consulta sin coincidencias y restablecer filtros. |
+| 8–10 | Mostrar WebP, carga diferida, dimensiones de imágenes y Lighthouse. |
+| 10–15 | Responder las preguntas del docente. |
+
+La rúbrica pide participación de todos los integrantes. El equipo debe confirmar con el docente si autoriza la exposición individual.
 
 ### Preguntas que conviene practicar
 
