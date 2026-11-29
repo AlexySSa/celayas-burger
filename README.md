@@ -2,7 +2,7 @@
 
 Sitio informativo y adaptable de CELAYAS BURGER, en Lolotique, San Miguel. Proyecto final de Diseño Web Adaptable de la Universidad de Oriente, ciclo 02-2026.
 
-[Abrir el sitio público](https://hamburguesa-celaya.alexy12345.chatgpt.site)
+[Abrir el sitio público en Vercel](https://celayas-burger.vercel.app/)
 
 ## Ejecutar el sitio
 
