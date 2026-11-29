@@ -1,7 +1,7 @@
-# Los informes de Lighthouse son archivos generados.
-evidencia/*.html linguist-generated=true
+# Los reportes de Lighthouse son archivos generados.
+evidencia/*.html linguist-generated -linguist-detectable
 
-# El código fuente del sitio está dentro de dist.
-dist/index.html linguist-generated=false linguist-vendored=false
-dist/css/estilos.css linguist-generated=false linguist-vendored=false
-dist/js/menu.js linguist-generated=false linguist-vendored=false
+# Archivos fuente del sitio.
+dist/index.html linguist-language=HTML linguist-detectable -linguist-vendored -linguist-generated
+dist/css/estilos.css linguist-language=CSS linguist-detectable -linguist-vendored -linguist-generated
+dist/js/menu.js linguist-language=JavaScript linguist-detectable -linguist-vendored -linguist-generated
